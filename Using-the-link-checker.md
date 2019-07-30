@@ -2,7 +2,7 @@ The link checker is an essential part of the validation process that Linaro appl
 
 The simplest way to run the tool is to go into the directory containing the built site and run this command:
 
-`..\check-links.sh`
+`../check-links.sh`
 
 Note the use of two full-stops to reference the directory above the one you are currently in. This is done because you have to be inside the directory to be checked and the script is in the directory above that.
 
