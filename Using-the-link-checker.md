@@ -31,7 +31,7 @@ Tells the tool to skip checking of external references.
 
 There are a couple of other options but they are not useful when running the tool interactively.
 
-##External link checking
+## External link checking
 The tool checks multiple external links in parallel to get the final results as quickly as possible. While it is doing so, a number of characters are output to indicate progress and possible reasons for failure. Note that the pages are not necessarily checked in any particular order so the characters are just for information purposes.
 
 `.` - success
